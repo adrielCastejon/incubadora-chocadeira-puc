@@ -1,0 +1,1 @@
+"""Entrada do loop principal."""
